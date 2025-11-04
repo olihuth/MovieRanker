@@ -1,0 +1,27 @@
+# Em .gitignore
+
+# --- Dados Pessoais e Gerados ---
+*.csv
+*.db
+*.sqlite3
+
+# --- Chaves Secretas e Configuração ---
+.env
+.env.*
+!.env.example
+
+# --- Python / venv ---
+venv/
+*.pyc
+__pycache__/
+
+# --- Node.js / frontend ---
+frontend/node_modules/
+frontend/dist/
+frontend/.npm
+.npm/
+
+# --- Arquivos de IDE e OS ---
+.vscode/
+.DS_Store
+Thumbs.db
